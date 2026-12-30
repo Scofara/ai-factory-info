@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | AI Factory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="logo.png" alt="">AI Factory</a>
+    <nav aria-label="Pages"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p>AI Factory is an owner-operated local application for creating and publishing educational video content for Daily Brain Quests. This policy describes its use of Google and YouTube data and local information.</p>
+    <h2>Information accessed</h2>
+    <p>AI Factory uses YouTube API Services with the channel owner's OAuth consent. It accesses authorized channel identity, video and playlist identifiers, playlist membership, video processing and visibility information, publication timestamps, release schedules, and channel and video statistics. The optional Analytics permission permits access to engaged views, average viewing duration and average viewed percentage. The application also sends the owner's approved video files, titles, descriptions, tags, audience and synthetic-content disclosures, visibility and requested publication times to YouTube.</p>
+    <h2>How information is used</h2>
+    <p>The data supports channel verification, approved video publication, playlist assignment, release reconciliation, and the owner's performance dashboard. API data is used for the features authorized by the owner. Google handles OAuth consent and API processing under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. AI Factory does not sell data, serve advertising, or share authorized API data with unrelated third parties. Access to locally stored authorized data is restricted to the owner and their authorized operators.</p>
+    <h2>Storage and security</h2>
+    <p>Application data, editorial records and generated videos are stored on the operator's computer in a local database and files. OAuth credentials and resumable upload sessions are encrypted for the current Windows user. Cached statistics expire after 30 days without refresh. The local web interface uses authentication, session and CSRF cookies, and a browser theme preference. The public information pages have no account form, analytics tracking or advertising scripts; their hosting provider may process ordinary web request information under its own privacy policy.</p>
+    <h2>Revoking access and deleting data</h2>
+    <p>The owner can revoke authorization and remove locally stored authorized data using the local command <code>manage.py youtube_connection disconnect</code> after stopping the publication worker. It revokes the token, clears stored authorized video and playlist IDs, remote status, cached statistics and encrypted credentials, and pauses API publishing. Locally produced videos and editorial and attempt history are retained. Existing videos and release schedules can be managed separately in YouTube Studio.</p>
+    <p>Access can also be revoked through <a href="https://security.google.com/settings/security/permissions">Google Account access settings</a>. After external revocation, the application clears authorized data when revocation is detected; run the local disconnect command promptly to remove the local data even when the application is offline. For deletion requests, questions or concerns, contact the developer below.</p>
+    <h2>Contact</h2>
+    <p>For privacy questions, concerns or requests concerning AI Factory, contact the developer through <a href="https://github.com/Scofara/ai-factory-info/issues/new">the project's contact issue</a> or <a href="https://github.com/Scofara">the developer's GitHub profile</a>. Issues are public; ask for a private contact method before sharing personal information.</p>
+    <p>See also the <a href="terms.html">Terms of Service</a> and <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+  </main>
+  <footer>AI Factory · Daily Brain Quests</footer>
+</body>
+</html>
